@@ -236,9 +236,24 @@ clash女孩强调独立自主和真实表达，敢于挑战规范，而传统女
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 是否支持多节点手动管理？</h5></div>
+    <div class="panel-heading"><h5>Trojan 的证书配置错误会导致什么问题？</h5></div>
     <div class="panel-body">
-        支持。用户可以手动输入节点参数或扫描二维码导入节点，并可进行修改或删除。虽然不支持订阅自动更新，但足够满足轻量用户对节点管理和分流的基本需求。<hr />    </div>
+        如果 TLS 证书无效或域名不匹配，Trojan 客户端将无法建立安全连接，导致节点无法使用。需要确保证书有效、域名正确，才能保证正常访问。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 的策略组支持按延迟选择节点吗？</h5></div>
+    <div class="panel-body">
+        支持。Sing-box 会根据节点延迟自动选择最优节点，结合策略组和路由规则，实现智能分流。延迟最低的节点优先被使用，提高网络访问速度和稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray QUIC 模式适合哪些网络环境？</h5></div>
+    <div class="panel-body">
+        QUIC 基于 UDP 协议，支持多路复用和零握手，适合高丢包和不稳定网络环境。可提升视频、游戏和即时通讯流量的稳定性和访问速度，提高网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekobox 是否支持多配置文件切换？</h5></div>
+    <div class="panel-body">
+        支持。Nekobox 允许用户创建多个配置文件并快速切换，适合在不同网络环境下使用不同规则。例如家用网络与移动数据可使用独立的配置方案。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Sing-box 是否支持多出口自动选择？</h5></div>
@@ -246,9 +261,19 @@ clash女孩强调独立自主和真实表达，敢于挑战规范，而传统女
         支持。通过配置路由规则和策略组，Sing-box 可以自动判断流量类型并选择最佳出口，实现智能分流和多节点负载均衡，提高访问效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 的策略组支持按延迟选择节点吗？</h5></div>
+    <div class="panel-heading"><h5>Potatso Lite 是否支持多节点手动管理？</h5></div>
     <div class="panel-body">
-        支持。Sing-box 会根据节点延迟自动选择最优节点，结合策略组和路由规则，实现智能分流。延迟最低的节点优先被使用，提高网络访问速度和稳定性。<hr />    </div>
+        支持。用户可以手动输入节点参数或扫描二维码导入节点，并可进行修改或删除。虽然不支持订阅自动更新，但足够满足轻量用户对节点管理和分流的基本需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS 的 XTLS 模式能提升传输效率吗？</h5></div>
+    <div class="panel-body">
+        XTLS 模式通过减少冗余加密和握手次数，降低延迟，提高吞吐量。在高并发和短连接场景下，效率明显优于普通 TLS，同时保持数据安全性和隐蔽性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS + XTLS 在移动网络的优势？</h5></div>
+    <div class="panel-body">
+        XTLS 模式减少握手次数和加密开销，适合高延迟或不稳定的移动网络。结合策略组和多节点切换，可提升网页浏览、视频播放和游戏的连接稳定性和流畅度。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekoray 如何实现节点延迟自动切换？</h5></div>
@@ -258,32 +283,7 @@ clash女孩强调独立自主和真实表达，敢于挑战规范，而传统女
 <div class="panel panel-default">
     <div class="panel-heading"><h5>WinXray 的 PAC 模式适合哪些场景？</h5></div>
     <div class="panel-body">
-        PAC 模式通过规则动态决定流量是否走代理。适合访问国内外混合网站环境，无需手动切换节点，自动分流提高网络访问效率和连接稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan 的证书配置错误会导致什么问题？</h5></div>
-    <div class="panel-body">
-        如果 TLS 证书无效或域名不匹配，Trojan 客户端将无法建立安全连接，导致节点无法使用。需要确保证书有效、域名正确，才能保证正常访问。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekobox 是否支持多配置文件切换？</h5></div>
-    <div class="panel-body">
-        支持。Nekobox 允许用户创建多个配置文件并快速切换，适合在不同网络环境下使用不同规则。例如家用网络与移动数据可使用独立的配置方案。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS + XTLS 在移动网络的优势？</h5></div>
-    <div class="panel-body">
-        XTLS 模式减少握手次数和加密开销，适合高延迟或不稳定的移动网络。结合策略组和多节点切换，可提升网页浏览、视频播放和游戏的连接稳定性和流畅度。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray QUIC 模式适合哪些网络环境？</h5></div>
-    <div class="panel-body">
-        QUIC 基于 UDP 协议，支持多路复用和零握手，适合高丢包和不稳定网络环境。可提升视频、游戏和即时通讯流量的稳定性和访问速度，提高网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS 的 XTLS 模式能提升传输效率吗？</h5></div>
-    <div class="panel-body">
-        XTLS 模式通过减少冗余加密和握手次数，降低延迟，提高吞吐量。在高并发和短连接场景下，效率明显优于普通 TLS，同时保持数据安全性和隐蔽性。    </div>
+        PAC 模式通过规则动态决定流量是否走代理。适合访问国内外混合网站环境，无需手动切换节点，自动分流提高网络访问效率和连接稳定性。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -331,16 +331,16 @@ clash女孩强调独立自主和真实表达，敢于挑战规范，而传统女
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-9.htm" title="「11月9日」每日订阅更新，20.1M/S高速V2ray节点/Clash节点/Singbox节点/Shadowrocket节点/SSR节点/Trojan节点/Clash Verge免费节点链接分享">「11月9日」每日订阅更新，20.1M/S高速V2ray节点/Clash节点/Singbox节点/Shadowrocket节点/SSR节点/Trojan节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-clash-verge-rev-node-2026-11-13.htm" title="「11月13日」每日订阅更新，18.4M/S高速Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Clash Verge免费节点链接分享">「11月13日」每日订阅更新，18.4M/S高速Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-latest-clash-verge-rev-node.htm" title="「11月12日」每日订阅更新，22.8M/S高速Trojan节点/SSR节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享">「11月12日」每日订阅更新，22.8M/S高速Trojan节点/SSR节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-14-clash-verge-rev-node-share.htm" title="「11月14日」每日订阅更新，20M/S高速V2ray节点/Shadowrocket节点/Trojan节点/SSR节点/Clash节点/Singbox节点/Clash Verge免费节点链接分享">「11月14日」每日订阅更新，20M/S高速V2ray节点/Shadowrocket节点/Trojan节点/SSR节点/Clash节点/Singbox节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-6-free-node-subscribe.htm" title="「11月6日」每日订阅更新，19.9M/S高速V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/Singbox节点/Clash Verge免费节点链接分享">「11月6日」每日订阅更新，19.9M/S高速V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/Singbox节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-7.htm" title="「12月7日」每日订阅更新，21.5M/S高速Trojan节点/Shadowrocket节点/SSR节点/V2ray节点/Singbox节点/Clash节点/Clash Verge免费节点链接分享">「12月7日」每日订阅更新，21.5M/S高速Trojan节点/Shadowrocket节点/SSR节点/V2ray节点/Singbox节点/Clash节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-node-2026-12-23.htm" title="每日免费代理节点分享|Singbox订阅/Clash节点/SSR节点|19.1M/S高速线路">每日免费代理节点分享|Singbox订阅/Clash节点/SSR节点|19.1M/S高速线路</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-free-subscribe-node.htm" title="「11月20日」每日订阅更新，19M/S高速Singbox节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享">「11月20日」每日订阅更新，19M/S高速Singbox节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-latest-clash-verge-rev-node.htm" title="「12月8日」每日订阅更新，19.9M/S高速Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Clash Verge免费节点链接分享">「12月8日」每日订阅更新，19.9M/S高速Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-node-share.htm" title="「11月8日」每日订阅更新，21.2M/S高速SSR节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash节点/Clash Verge免费节点链接分享">「11月8日」每日订阅更新，21.2M/S高速SSR节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-19.htm" title="「11月19日」每日订阅更新，21.3M/S高速Shadowrocket节点/Clash节点/SSR节点/Trojan节点/V2ray节点/Singbox节点/Clash Verge免费节点链接分享">「11月19日」每日订阅更新，21.3M/S高速Shadowrocket节点/Clash节点/SSR节点/Trojan节点/V2ray节点/Singbox节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-node-2026-12-9.htm" title="「12月9日」每日订阅更新，18.9M/S高速Singbox节点/SSR节点/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点/Clash Verge免费节点链接分享">「12月9日」每日订阅更新，18.9M/S高速Singbox节点/SSR节点/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点/Clash Verge免费节点链接分享</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-clash-verge-rev-node-2026-11-15.htm" title="「11月15日」每日订阅更新，20.2M/S高速Clash节点/Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享">「11月15日」每日订阅更新，20.2M/S高速Clash节点/Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-latest-clash-verge-rev-node.htm" title="「11月22日」每日订阅更新，19.7M/S高速Clash节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点/Singbox节点/Clash Verge免费节点链接分享">「11月22日」每日订阅更新，19.7M/S高速Clash节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点/Singbox节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-10-free-subscribe-node.htm" title="「11月10日」每日订阅更新，21.6M/S高速Shadowrocket节点/Trojan节点/Clash节点/Singbox节点/V2ray节点/SSR节点/Clash Verge免费节点链接分享">「11月10日」每日订阅更新，21.6M/S高速Shadowrocket节点/Trojan节点/Clash节点/Singbox节点/V2ray节点/SSR节点/Clash Verge免费节点链接分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-30-free-node-subscribe.htm" title="「11月30日」每日订阅更新，21.4M/S高速Clash节点/Shadowrocket节点/Singbox节点/Trojan节点/V2ray节点/SSR节点/Clash Verge免费节点链接分享">「11月30日」每日订阅更新，21.4M/S高速Clash节点/Shadowrocket节点/Singbox节点/Trojan节点/V2ray节点/SSR节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-6-clash-verge-rev-nodes.htm" title="「12月6日」每日订阅更新，21.9M/S高速Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/Clash Verge免费节点链接分享">「12月6日」每日订阅更新，21.9M/S高速Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/today-clash-verge-rev-node-2026-12-19.htm" title="「12月19日」每日订阅更新，20.1M/S高速Clash节点/Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Singbox节点/Clash Verge免费节点链接分享">「12月19日」每日订阅更新，20.1M/S高速Clash节点/Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Singbox节点/Clash Verge免费节点链接分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-node-2026-12-17.htm" title="「12月17日」每日订阅更新，20.7M/S高速Singbox节点/SSR节点/Clash节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享">「12月17日」每日订阅更新，20.7M/S高速Singbox节点/SSR节点/Clash节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash Verge免费节点链接分享</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -352,7 +352,7 @@ clash女孩强调独立自主和真实表达，敢于挑战规范，而传统女
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">16</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">23</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
